@@ -1,0 +1,25 @@
+/* Nuqta site: Paper and Ink, like the app. */
+:root { --paper: #F5F4F0; --surface: #FFFFFF; --line: #E6E4DE; --ink: #141414; --ink2: #4A4844; --ink3: #6E6B65; --orange: #C2410C; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #0B0B0C; --surface: #1C1C1E; --line: #3A3A3C; --ink: #FFFFFF; --ink2: #D1D1D6; --ink3: #A1A1A6; --orange: #F97316; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 Inter, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 32px; }
+nav.lang { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 20px; }
+.logo { width: 32px; height: 32px; border-radius: 8px; background: #141414; display: grid; grid-template-columns: repeat(2, 7px); gap: 4px; align-content: center; justify-content: center; }
+.logo i { width: 7px; height: 7px; border-radius: 50%; background: #FFF; }
+.logo i:last-child { background: #F97316; }
+nav.lang a { color: var(--ink3); text-decoration: none; font-size: 14px; }
+nav.lang a[aria-current] { color: var(--ink); font-weight: 600; }
+h1 { font-size: 34px; line-height: 40px; letter-spacing: -0.02em; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p, li { color: var(--ink2); }
+.date { color: var(--ink3); font-size: 14px; margin-bottom: 24px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; margin: 16px 0; }
+a { color: var(--orange); }
+.links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.links a { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 16px; color: var(--ink); text-decoration: none; font-weight: 600; }
+footer { margin-top: 48px; color: var(--ink3); font-size: 14px; }
